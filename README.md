@@ -1,5 +1,5 @@
-# John Mark
+# Hi, I’m John Mark
 
-- **Experience** — Previously at Kuaishou, Baidu, and Meituan
-- **Research** — AI agents and model post-training
-- **Open source** — Looking to contribute to projects in both areas
+- I’ve worked at Kuaishou, Baidu, and Meituan.
+- These days, I’m researching AI agents and model post-training.
+- I’d like to give back by contributing to the open-source tools I use.
